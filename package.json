@@ -1,0 +1,55 @@
+{
+    "name": "@ahsoka/pencil",
+    "version": "0.1.0",
+    "description": "",
+    "main": "dist/esm/index.mjs",
+    "types": "dist/esm/index.d.mts",
+    "scripts": {
+        "build": "tsdown"
+    },
+    "exports": {
+        ".": {
+            "import": {
+                "types": "./dist/esm/index.d.mts",
+                "default": "./dist/esm/index.mjs"
+            },
+            "require": {
+                "types": "./dist/cjs/index.d.cts",
+                "default": "./dist/cjs/index.cjs"
+            }
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "keywords": [
+        "colour",
+        "color",
+        "terminal",
+        "cli",
+        "formatting",
+        "ansi"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/AhsokaT/pencil.git"
+    },
+    "bugs": {
+        "url": "https://github.com/AhsokaT/pencil/issues"
+    },
+    "author": "Patrick Lynch",
+    "license": "MIT",
+    "devEngines": {
+        "packageManager": {
+            "name": "pnpm",
+            "version": "^11.17.0",
+            "onFail": "download"
+        }
+    },
+    "type": "module",
+    "devDependencies": {
+        "@types/node": "^26.6.11",
+        "tsdown": "^0.23.7",
+        "typescript": "^7.0.2"
+    }
+}
