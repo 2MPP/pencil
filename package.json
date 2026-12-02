@@ -5,7 +5,8 @@
     "main": "dist/esm/index.mjs",
     "types": "dist/esm/index.d.mts",
     "scripts": {
-        "build": "tsdown"
+        "build": "tsdown",
+        "prepublishOnly": "pnpm build"
     },
     "exports": {
         ".": {
